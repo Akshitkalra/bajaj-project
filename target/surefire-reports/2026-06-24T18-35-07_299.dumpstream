@@ -1,0 +1,5 @@
+# Created at 2026-06-24T18:35:09.097
+Boot Manifest-JAR contains absolute paths in classpath 'D:\akshit project\bfhl-api\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
